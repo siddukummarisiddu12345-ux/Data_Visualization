@@ -1,0 +1,15 @@
+{
+  "raw_csv_rows": 10800,
+  "clean_order_rows": 9994,
+  "unique_orders": 5009,
+  "unique_customers": 793,
+  "date_min": "2015-01-03",
+  "date_max": "2018-12-30",
+  "total_sales": 2297200.86,
+  "total_profit": 286397.02,
+  "overall_margin_pct": 12.47,
+  "total_quantity": 37873,
+  "loss_order_line_pct": 18.72,
+  "returned_line_pct": 8.0,
+  "avg_ship_days": 3.96
+}
